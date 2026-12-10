@@ -1,0 +1,16 @@
+gta-v-enhanced
+gta-v-enhanced-windows
+gta-v-enhanced-offline
+gta-v-enhanced-tool
+gta-v-windows
+gta-v-offline
+gta-v-tool
+gta-5-enhanced
+gta-v
+optimizer
+performance
+config-optimizer
+gta-v-enhanced-graphics-settings
+gta-v-enhanced-performance-presets
+gta-v-enhanced-config-tweaker
+gta-v-enhanced-optimizer

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hectomoonrattle.github.io/gta-v-enhanced-optimizer/sitemap.xml
